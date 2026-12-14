@@ -44,19 +44,6 @@ h2{font-family:Impact,"Arial Narrow","Arial Black",sans-serif;font-weight:900;fo
 .menu h2{display:flex;align-items:center;justify-content:center;gap:.26em;transform:rotate(-2deg)}
 .menu h2 svg{flex:none;width:.62em;aspect-ratio:1;height:auto;color:var(--red);transform:rotate(-12deg)}
 .menu h2 svg:last-child{transform:scaleX(-1) rotate(-12deg)}
-.meals{margin:clamp(32px,3.5vw,60px) auto;display:grid;grid-template-columns:repeat(3,1fr);gap:4%}
-.dish{display:flex;flex-direction:column;align-items:center;text-align:center}
-.food{position:relative;display:block;aspect-ratio:1.02;width:80%;overflow:hidden;filter:drop-shadow(0 10px 8px #7b451230);transition:transform .3s}
-.food img{width:202%;position:absolute;top:0;left:-.5%}
-.plate img{left:-101.5%}
-.drink img{top:-104%;width:200%}
-.drink{transform:scale(.91);margin-top:-1%}
-.dish:hover .food{transform:translateY(-6px) rotate(-3deg)}
-.dish:hover .drink{transform:translateY(-6px) scale(.91) rotate(3deg)}
-.dish-name{margin-top:24px;display:flex;align-items:center;gap:13px;font-size:clamp(1.3rem,2vw,2rem);letter-spacing:-.045em;font-weight:900}
-.dish-name svg,.close{border-radius:50%;color:white;background:var(--red);width:30px;height:30px;padding:6px}
-.description{font-size:1.08rem;line-height:1.5;margin-top:9px}
-.note{text-align:center;line-height:1.5}
 .about{background:#ffe075;position:relative;isolation:isolate}
 .story{display:grid;grid-template-columns:51% 42%;gap:7%;align-items:center;padding:clamp(66px,7vw,120px) 0}
 .story p{margin:19px 0}
@@ -71,7 +58,6 @@ body:has(dialog[open]){overflow:hidden}
 .close{width:39px;height:39px;padding:7px;position:absolute;top:16px;right:16px;z-index:1}
 .close svg{transform:rotate(45deg)}
 #detail-image{width:68%;margin:0 auto 20px}
-#detail-image .food{width:100%}
 dialog h2{font-size:clamp(2rem,4vw,2.8rem)}
 dialog p{font-size:1.125rem;line-height:1.5;margin-top:16px;text-wrap:pretty}
 #extra{font-size:1rem;font-weight:700}
@@ -83,8 +69,8 @@ dialog p{font-size:1.125rem;line-height:1.5;margin-top:16px;text-wrap:pretty}
 .lemon{bottom:15%}
 .primary{padding:16px 28px}
 .location{padding:13px 20px}
-.meals{gap:2%}
-.dish-name{font-size:1.2rem;gap:8px}
+
+
 }
 @media(max-width:760px){
 .wrap{width:88%}
@@ -110,14 +96,72 @@ h1{width:96%;margin:auto}.menu h2{font-size:clamp(2.1rem,9.8vw,3.8rem)}
 .swirls{bottom:14%}
 .spark{right:4%}
 .wave{height:32px;width:160%}
-.meals{grid-template-columns:1fr;gap:42px}
-.dish{max-width:400px;margin:auto;width:100%}
-.dish-name{font-size:1.55rem;margin-top:10px}
-.food{width:74%}
+
+
+
+
 .story{display:flex;flex-direction:column-reverse;text-align:center;gap:44px}
 .story img{max-width:460px}
 footer .wrap{gap:20px;justify-content:center;flex-wrap:wrap;font-size:1rem}
 footer .brand{margin:0 30%}
 }
-@media(max-width:375px){header{gap:12px}.brand{width:91px}.location{padding:10px 13px}footer .wrap{gap:12px}.dish-name{font-size:1.25rem}}
+@media(max-width:375px){header{gap:12px}.brand{width:91px}.location{padding:10px 13px}footer .wrap{gap:12px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}
+.meals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5.4%;margin:clamp(35px,4vw,66px) 0 clamp(50px,6vw,96px)}
+.course{position:relative;min-width:0}
+.course+.course:before{content:"";position:absolute;left:-9%;top:0;bottom:0;border-left:2px dashed #0b5d3638}
+.photo{height:clamp(180px,18vw,270px);display:flex;align-items:center;justify-content:center;margin-bottom:22px}
+.food{position:relative;display:block;aspect-ratio:1.02;height:100%;overflow:hidden}
+.food img{width:202%;position:absolute;top:0;left:-.5%}
+.plate img{left:-101.5%}
+.drink img{top:-104%;width:200%}
+.food,.sushi{filter:drop-shadow(0 10px 8px #7b45122a)}
+.sushi{max-height:100%;object-fit:contain;transform:rotate(-5deg)}
+.menu h3{font:900 clamp(1.7rem,2.55vw,2.45rem)/1.14 Impact,"Arial Narrow",Arial,sans-serif;letter-spacing:-.025em;text-transform:uppercase;margin:0 0 18px}
+.course h3{border-bottom:3px solid var(--ink);padding-bottom:13px}
+.course p{font-size:clamp(1rem,1.25vw,1.17rem);line-height:1.5;letter-spacing:-.01em;text-wrap:pretty}
+.course h4{margin:18px 0 5px;font-size:1.03rem;font-weight:800}
+.price,dl div{display:flex;align-items:center;gap:10px;justify-content:space-between;min-height:46px;padding:9px 0;font-size:clamp(1rem,1.36vw,1.32rem);font-weight:700;border-bottom:1px solid #0b5d3636}
+.course b,dd{margin:0;white-space:nowrap;font-variant-numeric:tabular-nums}
+.course b{color:#c32518}
+.course .extra{margin-top:9px}
+.included{background:var(--yellow);display:inline-block;color:#21412e;font-size:1rem;font-weight:900;padding:7px 14px;transform:rotate(-2deg);margin:17px 0 20px;border-radius:5px;text-transform:uppercase}
+.beverages{display:grid;grid-template-columns:1fr 2fr;gap:5%;align-items:center;border-block:3px solid var(--ink);padding:32px 0}
+.drink-title{display:flex;align-items:center;gap:5%}
+.drink-title h3{margin:0}
+.drink{height:clamp(92px,10vw,145px);transform:rotate(-9deg)}
+dl{margin:0}
+.beverages dl{display:grid;grid-template-columns:1fr 1fr;column-gap:8%}
+.beverages dl div:nth-last-child(-n+2){border:0}
+.beverages dd{color:#c32518}
+.note{text-align:center;line-height:1.5;margin:25px 0 0;font-size:1rem}
+.close{border-radius:50%;color:white;background:var(--red)}
+.hours{margin:20px 0}
+.hours div{padding:13px 0;font-size:1.1rem;text-align:left}
+.hours dd{font-weight:900}
+@media(min-width:761px) and (max-width:1000px){
+.meals{gap:4.5%}
+.course+.course:before{left:-7.5%}
+.menu h3{font-size:clamp(1.4rem,2.9vw,1.75rem)}
+.price{gap:5px;font-size:1rem}
+.course .included{font-size:.9rem;padding-inline:8px}
+}
+@media(max-width:760px){
+.meals{grid-template-columns:1fr;gap:46px;max-width:465px;margin-inline:auto}
+.course+.course:before{display:none}
+.photo{height:clamp(175px,51vw,235px);margin-bottom:15px}
+.menu h3{font-size:clamp(1.65rem,7.3vw,2.1rem);text-align:center}
+.price,.beverages dl div{font-size:1.12rem;min-height:48px}
+.course p{font-size:1.07rem}
+.beverages{display:block;max-width:465px;margin:auto;padding:20px 0}
+.drink-title{justify-content:center;margin-bottom:14px}
+.beverages dl{display:block}
+.beverages dl div:nth-last-child(2){border-bottom:1px solid #0b5d3636}
+dialog#details{padding:44px 18px 24px}
+.hours div{font-size:1rem;gap:6px}
+}
+@media(max-width:365px){
+.hours div{flex-wrap:wrap;justify-content:center;flex-direction:column}
+header.wrap{gap:9px;width:93%}
+header .location{padding:10px 12px}
+}

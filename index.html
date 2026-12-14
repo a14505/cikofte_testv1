@@ -5,13 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#048241">
 <title>Abow! Çiğ köfte – Turkisk streetfood på hjul</title>
-<meta name="description" content="Upptäck Abow! Çiğ köfte, vår gröna foodtruck med turkisk streetfood. Kika på menyn och se var vi rullar in härnäst.">
+<meta name="description" content="Upptäck Abow! Çiğ köfte, vår gröna foodtruck med turkisk streetfood. Se våra rullar, tallrikar, çiğ köfte sushi och öppettider.">
 <link rel="icon" href="img/mark.webp">
 <link rel="stylesheet" href="style.css">
 <script src="app.js" defer></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9.4"/><path d="M12 6v6l4 2"/></g></symbol>
 <symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></g></symbol>
 <symbol id="rays" viewBox="0 0 70 70"><path fill="currentColor" d="M62 40Q44 4 53 1Q63-3 66 39Q64 43 62 40M45 48Q7 27 14 18Q21 11 49 45Q49 50 45 48M37 63Q-5 68 1 58Q2 50 38 60Z"/></symbol>
 <symbol id="plus" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M4 12h16M12 4v16"/></symbol>
@@ -21,7 +22,7 @@
 <header class="wrap">
 <a class="brand" href="#hem" aria-label="Abow! Çiğ köfte – hem"><img src="img/mark.webp" alt="Abow! çiğ köfte" width="1536" height="1024"></a>
 <nav id="nav" aria-label="Huvudmeny"><a href="#hem" aria-current="location">Hem</a><a href="#meny">Meny</a><a href="#om-oss">Om oss</a></nav>
-<button type="button" class="btn location" data-show="plats"><svg aria-hidden="true"><use href="#pin"/></svg>Hitta oss</button>
+<button type="button" class="btn location" data-show="plats"><svg aria-hidden="true"><use href="#clock"/></svg>Öppettider</button>
 <button class="toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Öppna navigering"><span></span><span></span></button>
 </header>
 <div class="wrap stage">
@@ -44,19 +45,62 @@
 <section class="menu wrap" id="meny">
 <h2><svg aria-hidden="true"><use href="#rays"/></svg>Vår meny<svg aria-hidden="true"><use href="#rays"/></svg></h2>
 <div class="meals">
-<button type="button" class="dish" data-show="durum"><span class="food"><img src="img/menu.webp" alt=""></span><span class="dish-name">Çiğ köfte dürüm<svg aria-hidden="true"><use href="#plus"/></svg></span><span class="description">I tunt bröd med frasig sallad och tomat.</span></button>
-<button type="button" class="dish" data-show="tallrik"><span class="food plate"><img src="img/menu.webp" alt=""></span><span class="dish-name">Çiğ köfte tallrik<svg aria-hidden="true"><use href="#plus"/></svg></span><span class="description">Med salladsblad, persilja och citron.</span></button>
-<button type="button" class="dish" data-show="ayran"><span class="food drink"><img src="img/menu.webp" alt=""></span><span class="dish-name">Ayran<svg aria-hidden="true"><use href="#plus"/></svg></span><span class="description">En sval yoghurtdryck med en nypa salt.</span></button>
+<article class="course" id="rullar">
+  <div class="photo"><span class="food"><img src="img/menu.webp" alt="Çiğ köfte i tunt bröd"></span></div>
+  <h3>Rullar</h3>
+  <div class="price"><span>Çiğ köfte · 100 g</span><b>59 kr</b></div>
+  <div class="price"><span>Çiğ köfte · 150 g</span><b>69 kr</b></div>
+  <div class="price"><span>Çiğ köfte · 200 g</span><b>74 kr</b></div>
+  <h4>Toppings</h4>
+  <p>Isbergssallad, tomat, inlagd gurka, majs, citronjuice, granatäppelsås och stark sås.</p>
+  <div class="price extra"><span>Doritos</span><b>+3 kr</b></div>
+</article>
+<article class="course" id="tallrikar">
+  <div class="photo"><span class="food plate"><img src="img/menu.webp" alt="Handformad çiğ köfte på ett fat"></span></div>
+  <h3>Tallrikar</h3>
+  <div class="price"><span>Çiğ köfte · 250 g</span><b>89 kr</b></div>
+  <div class="large-plate">
+    <div class="price"><span>Çiğ köfte · 500 g</span><b>139 kr</b></div>
+    <div class="included">2 ayran ingår!</div>
+  </div>
+  <p>Vi formar vår çiğ köfte för hand. Båda storlekarna serveras med isbergssallad, tomat, inlagd gurka och sås. Brödet får du vid sidan om.</p>
+</article>
+<article class="course" id="sushi">
+  <div class="photo"><img class="sushi" src="img/sushi.webp" width="900" height="600" alt="Çiğ köfte i sushibitar med ett frasigt täcke av Doritos"></div>
+  <h3>Çiğ köfte sushi</h3>
+  <div class="price"><span>En portion</span><b>99 kr</b></div>
+  <div class="included">Dricka ingår!</div>
+  <p>Vi rullar çiğ köfte med isbergssallad, tomat, inlagd gurka och sås. Sedan täcker vi rullen med krossade Doritos och skär den i sushibitar.</p>
+</article>
 </div>
-<p class="note">En försmak av vår meny. Utbud och priser bekräftas inför premiären.</p>
+<section class="beverages" id="drycker">
+  <div class="drink-title"><span class="food drink"><img src="img/menu.webp" alt=""></span><h3>Drycker</h3></div>
+  <dl>
+    <div><dt>Ayran</dt><dd>15 kr</dd></div>
+    <div><dt>Cuba Cola / Zero</dt><dd>20 kr</dd></div>
+    <div><dt>Zingo / Zero</dt><dd>20 kr</dd></div>
+    <div><dt>Ramlösa</dt><dd>20 kr</dd></div>
+  </dl>
+</section>
+<p class="note">Fråga oss i vagnen om du vill veta mer om ingredienser och allergener.</p>
 </section>
 <section class="about" id="om-oss"><div class="wrap story">
 <img src="img/truck.webp" width="1536" height="1024" loading="lazy" alt="Illustration av vår gröna Abow!-vagn">
-<div><h2>Om oss</h2><p>Vi är Abow! Snart rullar vi ut med vår gröna foodtruck för att bjuda på en turkisk gatuköksfavorit, çiğ köfte.</p><p>Vi knådar fin bulgur med kryddor och formar små bitar för hand. Prova en i ett krispigt salladsblad, pressa över lite citron och ta en tugga. Eller ta med allt i en dürüm på vägen.</p>
-<button class="btn primary" type="button" data-show="plats"><svg aria-hidden="true"><use href="#pin"/></svg>Hitta oss</button></div>
+<div><h2>Om oss</h2><p>Vi är Abow! I vår gröna foodtruck serverar vi çiğ köfte, en favorit från de turkiska gatuköken.</p><p>Vi knådar fin bulgur med kryddor och formar små bitar för hand. Prova en i ett krispigt salladsblad, pressa över lite citron och ta en tugga. Vill du ha lite extra krisp? Prova vår çiğ köfte sushi med krossade Doritos.</p>
+<button class="btn primary" type="button" data-show="plats"><svg aria-hidden="true"><use href="#clock"/></svg>Öppettider</button></div>
 </div></section>
 </main>
-<footer><div class="wrap"><a href="#hem" class="brand" aria-label="Till startsidan"><img src="img/mark.webp" alt="Abow! çiğ köfte" width="1536" height="1024"></a><a href="#hem">Hem</a><a href="#meny">Meny</a><a href="#om-oss">Om oss</a><button data-show="plats">Hitta oss</button></div></footer>
-<dialog id="details" aria-labelledby="heading"><form method="dialog"><button class="close" aria-label="Stäng"><svg aria-hidden="true"><use href="#plus"/></svg></button></form><div id="detail-image"></div><h2 id="heading"></h2><p id="copy"></p><p id="extra"></p></dialog>
+<footer><div class="wrap"><a href="#hem" class="brand" aria-label="Till startsidan"><img src="img/mark.webp" alt="Abow! çiğ köfte" width="1536" height="1024"></a><a href="#hem">Hem</a><a href="#meny">Meny</a><a href="#om-oss">Om oss</a><button data-show="plats">Öppettider</button></div></footer>
+<dialog id="details" aria-labelledby="heading">
+<form method="dialog"><button class="close" aria-label="Stäng"><svg aria-hidden="true"><use href="#plus"/></svg></button></form>
+<div id="detail-image"><img src="img/truck.webp" width="1536" height="1024" alt=""></div>
+<h2 id="heading">Öppettider</h2>
+<dl class="hours">
+<div><dt>Måndag–torsdag</dt><dd>11:00 – 20:00</dd></div>
+<div><dt>Fredag</dt><dd>14:00 – 22:00</dd></div>
+<div><dt>Lördag–söndag</dt><dd>11:00 – 22:00</dd></div>
+</dl>
+<p>Här kommer vi också att lägga ut adressen till vår gröna foodtruck.</p>
+</dialog>
 </body>
 </html>
