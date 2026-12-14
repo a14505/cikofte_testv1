@@ -1,0 +1,123 @@
+*{box-sizing:border-box}
+:root{--cream:#fff8e5;--yellow:#ffda3d;--red:#df261d;--ink:#074c30;--green:#058442;--max:1280px;color:var(--ink);background:var(--cream);font-family:"Trebuchet MS","Avenir Next",Arial,sans-serif;scroll-behavior:smooth}
+body,h1,h2,p{margin:0}
+a,button{color:inherit;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+button{padding:0;background:none;border:0;font:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid #ff9929;outline-offset:6px}
+img,svg{display:block}
+img{width:100%;height:auto}
+.wrap{width:min(86%,var(--max));margin:auto}
+.hero{isolation:isolate;position:relative;overflow:hidden;background:radial-gradient(ellipse at 69% 46%,#169748,transparent 55%),linear-gradient(110deg,#057c40,#088846 55%,#057c40);color:var(--cream)}
+.hero:before,.about:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.18;mix-blend-mode:soft-light;background:url("img/grain.svg")}
+header{display:grid;align-items:center;grid-template-columns:1fr auto 1fr;position:relative;z-index:4;padding:clamp(14px,1.5vw,24px) 0}
+.brand{display:block;width:clamp(122px,10.3vw,160px);filter:drop-shadow(0 3px 1px #00341824)}
+nav,footer .wrap{display:flex;align-items:center;gap:clamp(32px,3.5vw,58px);font-size:1.14rem;font-weight:700}
+nav a{position:relative;padding:10px 0}
+nav a:after{content:"";height:6px;position:absolute;bottom:0;left:-5%;right:-5%;transform:scaleX(0) rotate(-4deg);transition:transform .2s;background:var(--yellow);border-radius:100% 30% 90% 16%}
+nav a:hover:after,nav a[aria-current]:after{transform:scaleX(1) rotate(-4deg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;line-height:1.25;border-radius:100px;font-weight:800;transition:transform .2s,background .2s;letter-spacing:-.025em;font-family:Arial,sans-serif}
+.btn:hover{transform:translateY(-3px)}
+.btn:active{transform:translateY(1px)}
+.btn svg{width:1.26em;height:1.26em}
+.location{justify-self:end;font-size:1.09rem;background:var(--cream);color:var(--ink);padding:15px 25px}
+.location:hover{background:var(--yellow)}
+.primary{padding:19px 32px;color:white;background:var(--red);font-size:1.18rem;box-shadow:0 4px 0 #952117}
+.primary:hover{background:#cd2015}
+.toggle{display:none}
+.stage{display:flex;align-items:center;position:relative;padding:clamp(40px,3.65vw,68px) 0 clamp(90px,7.85vw,138px)}
+.intro{width:49%;z-index:1}
+h1{width:101%;transform:rotate(-3deg);transform-origin:center left;filter:drop-shadow(1px 4px 0 #09562c4d)}
+.intro p,.story p{font-size:clamp(1.125rem,1.45vw,1.36rem);line-height:1.48;letter-spacing:-.017em;font-weight:500;text-wrap:pretty}
+.intro p{margin:clamp(0px,.15vw,5px) 0 clamp(24px,2vw,36px);max-width:24em;width:95%;color:white}
+.art{position:absolute;left:52%;top:0;width:50%;height:100%}
+.herofood{position:absolute;width:97%;top:45.5%;left:3.5%;transform:translateY(-50%) rotate(-6deg);filter:drop-shadow(0 22px 15px #00321e55)}
+.seal{position:absolute;width:24%;top:4%;right:0;transform:rotate(12deg);filter:drop-shadow(0 5px 0 #045b35aa)}
+.shine{position:absolute;width:13%;height:auto;aspect-ratio:1;left:-4%;top:6%;transform:rotate(-11deg)}
+.lemon{width:25%;position:absolute;bottom:13%;left:5%;aspect-ratio:1;overflow:hidden;transform:rotate(-14deg);filter:drop-shadow(1px 12px 10px #00431d66)}
+.lemon img{width:200%;transform:translate(-50%,-50%)}
+.swirls,.spark{position:absolute}
+.swirls{width:15%;bottom:19%;left:34%;transform:rotate(68deg)}
+.spark{width:8%;top:35%;right:7%;transform:rotate(14deg)}
+.wave{position:absolute;bottom:-1px;left:0;width:100%;height:clamp(36px,4.4vw,75px)}
+.menu{padding:clamp(42px,4vw,76px) 0 clamp(70px,7vw,110px)}
+h2{font-family:Impact,"Arial Narrow","Arial Black",sans-serif;font-weight:900;font-size:clamp(2.35rem,5.8vw,6rem);line-height:1.14;letter-spacing:-.024em;text-transform:uppercase}
+.menu h2{display:flex;align-items:center;justify-content:center;gap:.26em;transform:rotate(-2deg)}
+.menu h2 svg{flex:none;width:.62em;aspect-ratio:1;height:auto;color:var(--red);transform:rotate(-12deg)}
+.menu h2 svg:last-child{transform:scaleX(-1) rotate(-12deg)}
+.meals{margin:clamp(32px,3.5vw,60px) auto;display:grid;grid-template-columns:repeat(3,1fr);gap:4%}
+.dish{display:flex;flex-direction:column;align-items:center;text-align:center}
+.food{position:relative;display:block;aspect-ratio:1.02;width:80%;overflow:hidden;filter:drop-shadow(0 10px 8px #7b451230);transition:transform .3s}
+.food img{width:202%;position:absolute;top:0;left:-.5%}
+.plate img{left:-101.5%}
+.drink img{top:-104%;width:200%}
+.drink{transform:scale(.91);margin-top:-1%}
+.dish:hover .food{transform:translateY(-6px) rotate(-3deg)}
+.dish:hover .drink{transform:translateY(-6px) scale(.91) rotate(3deg)}
+.dish-name{margin-top:24px;display:flex;align-items:center;gap:13px;font-size:clamp(1.3rem,2vw,2rem);letter-spacing:-.045em;font-weight:900}
+.dish-name svg,.close{border-radius:50%;color:white;background:var(--red);width:30px;height:30px;padding:6px}
+.description{font-size:1.08rem;line-height:1.5;margin-top:9px}
+.note{text-align:center;line-height:1.5}
+.about{background:#ffe075;position:relative;isolation:isolate}
+.story{display:grid;grid-template-columns:51% 42%;gap:7%;align-items:center;padding:clamp(66px,7vw,120px) 0}
+.story p{margin:19px 0}
+.story .btn{margin-top:12px}
+.story img{transform:rotate(-3deg)}
+footer{background:var(--green);color:var(--cream);padding:30px 0}
+footer .brand{margin-right:auto;width:120px}
+footer a:hover,footer button:hover{color:var(--yellow)}
+dialog{color:var(--ink);background:var(--cream);border:0;border-radius:26px;text-align:center;padding:42px 32px 36px;width:min(92%,510px);max-height:90dvh}
+dialog::backdrop{background:#002818b8;backdrop-filter:blur(6px)}
+body:has(dialog[open]){overflow:hidden}
+.close{width:39px;height:39px;padding:7px;position:absolute;top:16px;right:16px;z-index:1}
+.close svg{transform:rotate(45deg)}
+#detail-image{width:68%;margin:0 auto 20px}
+#detail-image .food{width:100%}
+dialog h2{font-size:clamp(2rem,4vw,2.8rem)}
+dialog p{font-size:1.125rem;line-height:1.5;margin-top:16px;text-wrap:pretty}
+#extra{font-size:1rem;font-weight:700}
+@media(max-width:1024px){
+.wrap{width:89%}
+.intro p{font-size:1.08rem}
+.stage{padding:44px 0 90px}
+.seal{top:7%}
+.lemon{bottom:15%}
+.primary{padding:16px 28px}
+.location{padding:13px 20px}
+.meals{gap:2%}
+.dish-name{font-size:1.2rem;gap:8px}
+}
+@media(max-width:760px){
+.wrap{width:88%}
+header{display:flex;padding:12px 0;gap:18px}
+.brand{width:104px}
+.location{margin-left:auto;font-size:1rem;gap:6px;padding:11px 17px}
+.toggle{display:flex;flex-direction:column;align-items:center;justify-content:center;width:32px;height:44px;gap:7px}
+.toggle span{width:28px;height:3px;background:currentColor;border-radius:6px;transition:transform .2s}
+.toggle[aria-expanded=true] span:first-child{transform:translateY(5px) rotate(45deg)}
+.toggle[aria-expanded=true] span:last-child{transform:translateY(-5px) rotate(-45deg)}
+nav{display:none;position:absolute;top:100%;right:0;left:0;background:var(--cream);color:var(--ink);padding:16px 20px;border-radius:18px;justify-content:space-around;gap:10px;box-shadow:0 12px 30px #003a223b}
+nav.open{display:flex}
+.stage{display:block;padding:36px 0 2px}
+.intro{width:100%;max-width:490px;margin:auto;text-align:center;position:relative}
+h1{width:96%;margin:auto}.menu h2{font-size:clamp(2.1rem,9.8vw,3.8rem)}
+.intro p{margin:9px auto 20px;font-size:1.05rem;line-height:1.42;width:100%;max-width:22em}
+.primary{font-size:1.05rem;padding:15px 25px}
+.art{position:relative;left:auto;width:94%;max-width:420px;aspect-ratio:1;margin:21px auto 20px}
+.herofood{width:94%;left:4%;top:49%}
+.shine{top:6%;left:-1%}
+.seal{width:27%;top:2%;right:-2%}
+.lemon{bottom:6%;left:0}
+.swirls{bottom:14%}
+.spark{right:4%}
+.wave{height:32px;width:160%}
+.meals{grid-template-columns:1fr;gap:42px}
+.dish{max-width:400px;margin:auto;width:100%}
+.dish-name{font-size:1.55rem;margin-top:10px}
+.food{width:74%}
+.story{display:flex;flex-direction:column-reverse;text-align:center;gap:44px}
+.story img{max-width:460px}
+footer .wrap{gap:20px;justify-content:center;flex-wrap:wrap;font-size:1rem}
+footer .brand{margin:0 30%}
+}
+@media(max-width:375px){header{gap:12px}.brand{width:91px}.location{padding:10px 13px}footer .wrap{gap:12px}.dish-name{font-size:1.25rem}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*{transition:none!important}}

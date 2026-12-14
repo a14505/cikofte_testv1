@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#048241">
+<title>Abow! Çiğ köfte – Turkisk streetfood på hjul</title>
+<meta name="description" content="Upptäck Abow! Çiğ köfte, vår gröna foodtruck med turkisk streetfood. Kika på menyn och se var vi rullar in härnäst.">
+<link rel="icon" href="img/mark.webp">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></g></symbol>
+<symbol id="rays" viewBox="0 0 70 70"><path fill="currentColor" d="M62 40Q44 4 53 1Q63-3 66 39Q64 43 62 40M45 48Q7 27 14 18Q21 11 49 45Q49 50 45 48M37 63Q-5 68 1 58Q2 50 38 60Z"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M4 12h16M12 4v16"/></symbol>
+</defs></svg>
+<main>
+<section class="hero" id="hem" aria-label="Abow! Çiğ köfte">
+<header class="wrap">
+<a class="brand" href="#hem" aria-label="Abow! Çiğ köfte – hem"><img src="img/mark.webp" alt="Abow! çiğ köfte" width="1536" height="1024"></a>
+<nav id="nav" aria-label="Huvudmeny"><a href="#hem" aria-current="location">Hem</a><a href="#meny">Meny</a><a href="#om-oss">Om oss</a></nav>
+<button type="button" class="btn location" data-show="plats"><svg aria-hidden="true"><use href="#pin"/></svg>Hitta oss</button>
+<button class="toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Öppna navigering"><span></span><span></span></button>
+</header>
+<div class="wrap stage">
+<div class="intro">
+<h1><img src="img/title.svg" alt="Çiğ köfte på rull!" width="703" height="434"></h1>
+<p>Kryddig çiğ köfte, krispiga grönsaker och en skvätt citron. Direkt från vår gröna foodtruck.</p>
+<a class="btn primary" href="#meny"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2v6a4 4 0 0 0 8 0V2M7 2v20M20 22V2c-4 2-5 8-5 12h5"/></svg>Se menyn</a>
+</div>
+<div class="art">
+<img class="herofood" src="img/hero.webp" alt="Çiğ köfte med sallad, tomat och rödlök i ett tunt bröd" fetchpriority="high" width="1254" height="1254">
+<img class="seal" src="img/seal.svg" alt="Turkisk streetfood" width="200" height="200">
+<svg class="shine" aria-hidden="true"><use href="#rays"/></svg>
+<div class="lemon" aria-hidden="true"><img src="img/menu.webp" alt=""></div>
+<svg class="swirls" viewBox="0 0 90 55" aria-hidden="true"><path d="M5 46Q50 56 84 9M39 50Q66 45 79 25" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+<svg class="spark" viewBox="0 0 56 62" aria-hidden="true"><path d="M24 7Q22 24 5 30Q24 28 26 52Q30 29 46 25Q27 26 24 7Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="4"/></svg>
+</div>
+</div>
+<svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 33 Q80 67 180 37T360 34T540 35T720 35T900 35T1080 35T1260 35T1440 35V70H0Z"/></svg>
+</section>
+<section class="menu wrap" id="meny">
+<h2><svg aria-hidden="true"><use href="#rays"/></svg>Vår meny<svg aria-hidden="true"><use href="#rays"/></svg></h2>
+<div class="meals">
+<button type="button" class="dish" data-show="durum"><span class="food"><img src="img/menu.webp" alt=""></span><span class="dish-name">Çiğ köfte dürüm<svg aria-hidden="true"><use href="#plus"/></svg></span><span class="description">I tunt bröd med frasig sallad och tomat.</span></button>
+<button type="button" class="dish" data-show="tallrik"><span class="food plate"><img src="img/menu.webp" alt=""></span><span class="dish-name">Çiğ köfte tallrik<svg aria-hidden="true"><use href="#plus"/></svg></span><span class="description">Med salladsblad, persilja och citron.</span></button>
+<button type="button" class="dish" data-show="ayran"><span class="food drink"><img src="img/menu.webp" alt=""></span><span class="dish-name">Ayran<svg aria-hidden="true"><use href="#plus"/></svg></span><span class="description">En sval yoghurtdryck med en nypa salt.</span></button>
+</div>
+<p class="note">En försmak av vår meny. Utbud och priser bekräftas inför premiären.</p>
+</section>
+<section class="about" id="om-oss"><div class="wrap story">
+<img src="img/truck.webp" width="1536" height="1024" loading="lazy" alt="Illustration av vår gröna Abow!-vagn">
+<div><h2>Om oss</h2><p>Vi är Abow! Snart rullar vi ut med vår gröna foodtruck för att bjuda på en turkisk gatuköksfavorit, çiğ köfte.</p><p>Vi knådar fin bulgur med kryddor och formar små bitar för hand. Prova en i ett krispigt salladsblad, pressa över lite citron och ta en tugga. Eller ta med allt i en dürüm på vägen.</p>
+<button class="btn primary" type="button" data-show="plats"><svg aria-hidden="true"><use href="#pin"/></svg>Hitta oss</button></div>
+</div></section>
+</main>
+<footer><div class="wrap"><a href="#hem" class="brand" aria-label="Till startsidan"><img src="img/mark.webp" alt="Abow! çiğ köfte" width="1536" height="1024"></a><a href="#hem">Hem</a><a href="#meny">Meny</a><a href="#om-oss">Om oss</a><button data-show="plats">Hitta oss</button></div></footer>
+<dialog id="details" aria-labelledby="heading"><form method="dialog"><button class="close" aria-label="Stäng"><svg aria-hidden="true"><use href="#plus"/></svg></button></form><div id="detail-image"></div><h2 id="heading"></h2><p id="copy"></p><p id="extra"></p></dialog>
+</body>
+</html>
